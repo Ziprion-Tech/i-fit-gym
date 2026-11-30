@@ -5,7 +5,7 @@ Single-page website for I-FIT Gym & Fitness Club, a premium unisex gym in Bankim
 ## Live
 
 - **Vercel:** https://i-fit-gym.vercel.app
-- **GitHub:** https://github.com/kushik12debnath-bit/i-fit-gym
+- **GitHub:** https://github.com/Ziprion-Tech/i-fit-gym
 
 ## Stack
 
