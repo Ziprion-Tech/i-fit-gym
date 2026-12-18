@@ -51,3 +51,10 @@ The first production deploy was created with the Vercel CLI. To enable automatic
 - The free-tour form currently simulates a successful submission. Connect it to a booking endpoint or WhatsApp before going live.
 - No phone number is published because none could be verified.
 - Social preview image is intentionally omitted to keep stock imagery out. Add a hosted 1200×630 photo if link previews matter.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
